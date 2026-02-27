@@ -90,3 +90,19 @@ Ensure your wrangler.jsonc file is configured with your worker name and routes.
    * `CLIENT_SECRET`: The App Registration Secret
    * `STORAGE_ACCOUNT`: The name of your Config Storage Account (e.g., `cloudflaretable`)
    * `TABLE_NAME`: `ProtectedCustomers`
+
+
+# Step 4: Security of the Frontend
+
+To ensure the public cannot access this onboarding form, it must be secured behind Cloudflare Zero Trust.
+
+In the Cloudflare Dashboard, map a custom domain to your Worker (e.g., onboard.yourmsp.com) via Triggers -> Custom Domains; then disable the preview domains.
+
+Go to Zero Trust -> Access -> Applications.
+
+Click Add an Application -> Self-Hosted.
+
+Set the application name and enter the URL (onboard.yourmsp.com).
+
+Create a Policy (e.g., "Allow Engineers"). Set the action to Allow and configure the rules to only allow users ending in @yourmsp.com or members of a specific Entra ID Security Group.
+
