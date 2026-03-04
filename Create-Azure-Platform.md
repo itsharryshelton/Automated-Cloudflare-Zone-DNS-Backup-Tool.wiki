@@ -1,5 +1,9 @@
 ## Deployment Guide
 
+### Terraform Deployment
+
+Most of the below steps can be sped up by using the Terraform I've provided; recommend you read the readme on the terraform section, it does not deploy the logic app (as of v2.1.0) for the drift notifications, so make sure you follow the Wiki. I will look to improve this when I have the time.
+
 ### Step 1: Prepare the Cloudflare API Token
 You need a single Cloudflare API Token scoped to the accounts you wish to back up.
 
@@ -56,3 +60,6 @@ Grant the Automation Account's Managed Identity the following roles:
 4. Publish and attach a Schedule (e.g., 2:00 AM) - _Note: Massive amounts of zones will take time... make sure your schedule won't overlap if you've got thousands of domains..._
 5. Once the script is run, you should see your Blob Storage update with the customer and zones
 <img width="1144" height="526" alt="image" src="https://github.com/user-attachments/assets/af83d2ab-0373-4e38-981c-f64c6a569338" />
+
+### Step 8: Logic App
+Make sure to review the Logic App for Drift Notifications if you're using v2.1.0 onwards, as this will fail without! 
