@@ -19,6 +19,10 @@ We must grant the new App Registration permission to write to the configuration 
 4. Assign access to **User, group, or service principal**.
 5. Search for and select the `Cloudflare-Onboarding-Worker` app you just created. Click **Review + assign**.
 
+> [!IMPORTANT]
+> **Worker Code** The Worker code on this Repo is an older basic version, we recommend you migrate to the full Partner Portal; the Backup links with it fully: https://github.com/itsharryshelton/A.R.G.U.S-Cloudflare-Partner-Portal-for-MSPs/tree/main
+> Only use this Worker code if you only ever plan to use Backups and need a quick way to add them.
+
 ## Step 3: Cloudflare Worker Setup
 ## Prerequisites
 
